@@ -142,7 +142,7 @@
         days: [
           { uur: '8 3/4', werk: 'Rijplatenloods', omschrijving: 'Rijplaten schoonmaken, walsen' },
           { uur: '8', werk: 'Bouw Arnhem', omschrijving: 'Rijplaten leggen' },
-          { uur: '7 2/4', werk: 'Rijplatenloods', omschrijving: 'Onderhoud kraan' },
+          { uur: '7 1/2', werk: 'Rijplatenloods', omschrijving: 'Onderhoud kraan' },
           { uur: '8 1/4', werk: 'Nijmegen', omschrijving: 'Rijplaten ophalen' },
           { uur: '8 1/4', werk: 'Werkplaats', omschrijving: 'Diverse reparaties' },
           { uur: '', werk: '', omschrijving: '' },

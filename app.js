@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var D = window.DT;
-  var APP_VERSION = '1.0.3';
+  var APP_VERSION = '1.0.4';
 
   // ================================================================
   //  Hulpfuncties
@@ -867,7 +867,7 @@
       '<select id="s-round"><option value="nearest"' + (s.rounding === 'nearest' ? ' selected' : '') + '>Dichtstbijzijnde kwartier (standaard)</option>' +
       '<option value="down"' + (s.rounding === 'down' ? ' selected' : '') + '>Altijd naar beneden</option>' +
       '<option value="up"' + (s.rounding === 'up' ? ' selected' : '') + '>Altijd naar boven</option></select>' +
-      '<p class="small muted mt">Netto uren = (eindtijd − starttijd) − alle pauzes. Dat totaal wordt per dag afgerond op kwartieren: bij “dichtstbijzijnde” wordt 7:07 → 7, 7:08 → 7 1/4, 7:22 → 7 1/4, 7:23 → 7 2/4. Het weektotaal is de som van de afgeronde dagen.</p>' +
+      '<p class="small muted mt">Netto uren = (eindtijd − starttijd) − alle pauzes. Dat totaal wordt per dag afgerond op kwartieren: bij “dichtstbijzijnde” wordt 7:07 → 7, 7:08 → 7 1/4, 7:22 → 7 1/4, 7:23 → 7 1/2. Het weektotaal is de som van de afgeronde dagen.</p>' +
       '<label class="f">Werkdagen (voor de melding “geen registratie”)</label><div class="days-pick">' + dayChecks + '</div></div>' +
 
       '<div class="card"><h3>Printpositie &amp; kalibratie</h3>' +

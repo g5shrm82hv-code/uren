@@ -92,12 +92,12 @@
     if (mode === 'up') return Math.ceil(q - 1e-9);
     return Math.floor(q + 0.5);
   }
-  /** Kwartieren -> '7', '7 1/4', '7 2/4', '7 3/4', '1/4', '0' */
+  /** Kwartieren -> '7', '7 1/4', '7 1/2', '7 3/4', '1/4', '0' */
   function fmtQuarters(q) {
     q = Math.max(0, Math.round(q));
     var h = Math.floor(q / 4), r = q % 4;
     if (!r) return String(h);
-    var f = ['', '1/4', '2/4', '3/4'][r];
+    var f = ['', '1/4', '1/2', '3/4'][r];
     return h ? h + ' ' + f : f;
   }
   /** minuten -> 'u:mm' (voor ruwe duur, bv. 7:42) */

@@ -58,7 +58,7 @@ Dit gaat het makkelijkst op een computer (Windows of Mac).
 - Een dag vergeten? **Week** → tik op de dag → tijden invullen. Of gebruik de melding “Geen registratie voor …”.
 - Loopt een dag over middernacht, dan vul je gewoon een eindtijd in die vroeger is dan de starttijd. Alle uren tellen op de startdag.
 
-**Berekening:** netto = (eind − start) − alle pauzes, per dag afgerond op het dichtstbijzijnde kwartier (instelbaar). Notatie: 7, 7 1/4, 7 2/4, 7 3/4. Het weektotaal is de som van de afgeronde dagen.
+**Berekening:** netto = (eind − start) − alle pauzes, per dag afgerond op het dichtstbijzijnde kwartier (instelbaar). Notatie: 7, 7 1/4, 7 1/2, 7 3/4. Het weektotaal is de som van de afgeronde dagen.
 
 ## 7. Afdrukken
 
